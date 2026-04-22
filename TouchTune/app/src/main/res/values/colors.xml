@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 启动背景色，与图标背景和深色主题一致 -->
+    <color name="launcher_background">#0D0D1A</color>
+</resources>
